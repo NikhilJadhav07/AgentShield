@@ -1,0 +1,54 @@
+# Local AI tooling and private notes
+.claude/settings.local.json
+CLAUDE.md
+.cc10x/
+.superpowers/
+project-docs/
+
+# Environment
+.env
+.env.*
+!.env.example
+.envrc
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ChromaDB / vector store data
+chroma_db/
+*.chroma/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+temp/
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Internal planning docs
+docs/superpowers/
